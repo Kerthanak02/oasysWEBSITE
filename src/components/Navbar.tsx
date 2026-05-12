@@ -29,7 +29,30 @@ export default function Navbar() {
 
   const navItems: NavItem[] = [
     { name: 'Home', path: '/' },
-    { name: 'Services', path: '/#services' },
+    { name: 'About Us', path: '/about' },
+    { 
+      name: 'Products & Services', 
+      path: '/products', 
+      dropdown: [
+        { name: 'Banking Services', path: '/banking-services' },
+        { name: 'Money Transfer', path: '/money-transfer' },
+        { name: 'MicroATM', path: '/microatm' },
+        { name: 'Recharge & Bill Payment', path: '/recharge-bill-payment' },
+        { name: 'Travel & Insurance', path: '/travel-insurance' },
+        { name: 'POS / QR Payment', path: '/pos-qr' }
+      ] 
+    },
+    { name: 'Grievance & Complaints', path: '/grievance' },
+    { 
+      name: 'Company', 
+      path: '/company', 
+      dropdown: [
+        { name: 'About Us', path: '/about' },
+        { name: 'Careers', path: '/careers' },
+        { name: 'Contact Us', path: '/contact' },
+        { name: "FAQ's", path: '/faqs' }
+      ] 
+    },
   ];
 
   return (

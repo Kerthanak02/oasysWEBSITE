@@ -30,6 +30,7 @@ import MicroATM from './pages/MicroATM';
 import TravelInsurance from './pages/TravelInsurance';
 import POSPayment from './pages/POSPayment';
 import Careers from './pages/Careers';
+import Company from './pages/Company';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -62,7 +63,7 @@ export default function App() {
             <Route path="/careers" element={<Careers />} />
             <Route path="/credit-services" element={<CreditServices />} />
             <Route path="/grievance" element={<Grievance />} />
-            <Route path="/company" element={<div className="pt-32 text-center h-screen">Company Information Coming Soon</div>} />
+            <Route path="/company" element={<Company />} />
             <Route path="/faqs" element={<FAQs />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/training" element={<Training />} />

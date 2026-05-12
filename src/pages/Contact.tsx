@@ -12,9 +12,6 @@ export default function Contact() {
           animate={{ opacity: 1, y: 0 }}
           className="mb-20 text-center"
         >
-          <div className="mb-6 flex justify-center">
-            <Logo className="h-20" />
-          </div>
           <span className="text-[10px] font-black uppercase tracking-[0.3em] text-[#D946EF]">Oasys Pay Global Connect</span>
           <h1 className="mt-4 text-5xl font-black text-gray-900 md:text-7xl">
             Contact <span className="gradient-text">Us.</span>
